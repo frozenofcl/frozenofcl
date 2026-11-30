@@ -29,9 +29,6 @@ Interested in **backend engineering, innovative ideas, software development, and
 
 **Connect →**
 
-[`Email ↗`](mailto:sabareeshgm47@gmail.com) • [`Portfolio ↗`](https://frozenn.in) • [`LinkedIn ↗`](https://linkedin.com/in/sabareesh47) • [`Dev.to ↗`](https://dev.to/frozen-dev) • [`Medium ↗`](https://medium.com/@frozen.dev)
+[`Email ↗`](mailto:sabareeshgm47@gmail.com) • [`Portfolio ↗`](https://frozenn.in) • [`LinkedIn ↗`](https://linkedin.com/in/sabareesh47) • [`Dev.to ↗`](https://dev.to/frozenofcl) • [`Medium ↗`](https://medium.com/@frozen.dev)
 
-<!-- Activity log: 2026-08-28 -->
-<!-- Activity log: 2026-08-29 -->
-<!-- Activity log: 2026-08-30 -->
-<!-- Activity log: 2026-08-31 -->
+
