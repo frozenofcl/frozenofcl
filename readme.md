@@ -7,6 +7,6 @@
 </p>
 
 
-[`Email ↗`](mailto:sabareeshgm47@gmail.com) • [`Portfolio ↗`](https://frozenn.in) • [`LinkedIn ↗`](https://linkedin.com/in/sabareesh47) • [`Dev.to ↗`](https://dev.to/frozenofcl) • [`Medium ↗`](https://medium.com/@frozenofcl)
+[Email ↗](mailto:sabareeshgm47@gmail.com) • [Portfolio ↗](https://frozenn.in) • [LinkedIn ↗](https://linkedin.com/in/sabareesh47) • [Dev.to ↗](https://dev.frozenn.in/) • [Medium ↗](https://medium.com/@frozenofcl) • [Bluesky ↗](https://bsky.app/profile/frozenn.in) • [Discord ↗](https://chat.frozenn.in) • [Sponsors ↗](https://sponsor.frozenn.in)
 
 
