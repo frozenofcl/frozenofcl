@@ -8,6 +8,6 @@
 
 **Connect →**
 
-[`Email ↗`](mailto:sabareeshgm47@gmail.com) • [`Portfolio ↗`](https://frozenn.in) • [`LinkedIn ↗`](https://linkedin.com/in/sabareesh47) • [`Dev.to ↗`](https://dev.to/frozenofcl) • [`Medium ↗`](https://medium.com/@frozen.dev)
+[`Email ↗`](mailto:sabareeshgm47@gmail.com) • [`Portfolio ↗`](https://frozenn.in) • [`LinkedIn ↗`](https://linkedin.com/in/sabareesh47) • [`Dev.to ↗`](https://dev.to/frozenofcl) • [`Medium ↗`](https://medium.com/@frozenofcl)
 
 
