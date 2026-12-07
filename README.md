@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://frozenn.in">
-  <img src="https://raw.githubusercontent.com/frozenofcl/Archive/main/profile-card.svg" alt="Sabareesh G (@frozenofcl) — GitHub Profile Card" width="100%" />
+  <img src="https://raw.githubusercontent.com/frozenofcl/Archive/main/profile-card-amoled.svg" alt="Sabareesh G (@frozenofcl) — AMOLED Profile Card" width="100%" />
 </a>
 
 <br />
